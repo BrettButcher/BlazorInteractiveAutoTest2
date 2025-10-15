@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BlazorInteractiveAutoTest2.Client\BlazorInteractiveAutoTest2.Client.csproj" />
+    <PackageReference Include="Blazorise.Bootstrap5" Version="1.8.5" />
+    <PackageReference Include="Blazorise.Icons.FontAwesome" Version="1.8.5" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="9.0.6" />
+  </ItemGroup>
+
+</Project>
